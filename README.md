@@ -25,7 +25,7 @@
 <img src="https://github-readme-stats.vercel.app/api?username=hemanth-rs&show_icons=true&hide_border=true&bg_color=05080a&title_color=00ff9c&icon_color=22d3ee&text_color=c9d1d9" alt="GitHub stats" width="49%">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hemanth-rs&layout=compact&hide_border=true&bg_color=05080a&title_color=00ff9c&text_color=c9d1d9" alt="Top languages" width="49%">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hemanth-rs&bg_color=05080a&color=00ff9c&line=22d3ee&point=ffffff&area=true&hide_border=true" alt="Contribution graph" width="100%">
+<img src="https://gitshine.com/graph?username=hemanth-rs&bg_color=05080a&color=00ff9c&line=22d3ee&point=ffffff&area=true&hide_border=true" alt="Contribution graph" width="100%">
 
 <img src="assets/h-contact.svg" alt="./contact.sh" width="100%">
 
