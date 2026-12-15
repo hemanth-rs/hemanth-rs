@@ -202,8 +202,8 @@ def cards():
     m = (f'<text x="402" y="98" font-size="46" font-weight="700" text-anchor="middle" fill="{C}" filter="url(#glow)">&lt;/&gt;'
          f'<animate attributeName="opacity" values="1;.6;1" dur="3s" repeatCount="indefinite"/></text>'
          f'<rect x="378" y="112" width="48" height="4" fill="{G}"><animate attributeName="opacity" values="1;0" dur="1.06s" calcMode="discrete" repeatCount="indefinite"/></rect>')
-    card('21x-code-arena.svg', 'github.com/hemanth-rs', '21X Code Arena',
-         ['Public repository on GitHub.'], [], m)
+    card('21x-code-arena.svg', 'github.com/hemanth-rs/21x-code-arena', '21X Code Arena',
+         ['Secure coding competition platform for participants, challenges, submissions, judging,', 'leaderboards and real-time event monitoring.'], ['React', 'TypeScript', 'Supabase'], m)
 
 
 # ---------------------------------------------------------------- headers, status, CTA, footer
@@ -277,7 +277,7 @@ README = f'''<div align="center">
 <a href="{REPO}/InfraLens"><img src="assets/infralens.svg" alt="InfraLens" width="49%"></a>
 <a href="{REPO}/coffee-barista-agent"><img src="assets/coffee-barista-agent.svg" alt="coffee-barista-agent" width="49%"></a>
 <a href="{REPO}/dsa-algorithms-python"><img src="assets/dsa-algorithms-python.svg" alt="DSA Algorithms Python" width="49%"></a>
-<a href="{REPO}?tab=repositories"><img src="assets/21x-code-arena.svg" alt="21X Code Arena" width="49%"></a>
+<a href="{REPO}/21x-code-arena"><img src="assets/21x-code-arena.svg" alt="21X Code Arena" width="49%"></a>
 
 <a href="https://hemanth-rs.github.io"><img src="assets/explorer.svg" alt="Open the 3D repository explorer at hemanth-rs.github.io" width="100%"></a>
 

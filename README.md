@@ -14,7 +14,7 @@
 <a href="https://github.com/hemanth-rs/InfraLens"><img src="assets/infralens.svg" alt="InfraLens" width="49%"></a>
 <a href="https://github.com/hemanth-rs/coffee-barista-agent"><img src="assets/coffee-barista-agent.svg" alt="coffee-barista-agent" width="49%"></a>
 <a href="https://github.com/hemanth-rs/dsa-algorithms-python"><img src="assets/dsa-algorithms-python.svg" alt="DSA Algorithms Python" width="49%"></a>
-<a href="https://github.com/hemanth-rs?tab=repositories"><img src="assets/21x-code-arena.svg" alt="21X Code Arena" width="49%"></a>
+<a href="https://github.com/hemanth-rs/21x-code-arena"><img src="assets/21x-code-arena.svg" alt="21X Code Arena" width="49%"></a>
 
 <a href="https://hemanth-rs.github.io"><img src="assets/explorer.svg" alt="Open the 3D repository explorer at hemanth-rs.github.io" width="100%"></a>
 
